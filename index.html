@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miyū, the all-in-one Discord bot</title>
+<meta name="description" content="Music, levels, economy, tickets and moderation for Discord, with a dashboard in English and Polish.">
+<link rel="icon" href="assets/bot-avatar.png">
+<style>html,body{margin:0;background:#06070b;overflow-x:hidden}main{max-width:880px;margin:0 auto;padding:0 20px}</style>
+</head>
+<body><main>
+<div class="miyu_desc">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root { --color-brand: #0c8ce9 !important; --color-brand-100: #0c8ce9 !important; --color-brand-80: #0c8ce9cc !important; --color-brand-60: #0c8ce999 !important; --color-brand-40: #0c8ce966 !important; --color-brand-20: #0c8ce933 !important; --color-brand-10: #0c8ce91a !important; --color-brand-5: #0c8ce90d !important; }
+[aria-labelledby="overview"] > div > div:first-child > p.text-ui.paragraph-lg, [aria-labelledby="overview"] > div > div:first-child > hr.w-full { display: none; }
+.miyu_desc, .miyu_desc * { box-sizing: border-box; white-space: normal !important; font-family: "Geist", system-ui, sans-serif !important; }
+.miyu_desc { color: #fff; font-size: 16px; font-weight: 400; line-height: 1.45; }
+.miyu_desc img { max-width: 100%; user-select: none; -webkit-user-select: none; }
+.miyu_desc .mi-center { text-align: center; }
+.miyu_desc .mi-h { margin: 32px 0; font-size: 34px; font-weight: 700; letter-spacing: -.02em; }
+.miyu_desc .mi-hsub { margin: 24px 0; font-size: 24px; font-weight: 600; }
+.miyu_desc .mi-blue { color: #4fb3ff; font-style: italic; }
+.miyu_desc .mi-stats { display: flex; justify-content: center; flex-wrap: wrap; margin: -12px 0 56px; padding: 0; list-style: none; font-size: 24px; }
+.miyu_desc .mi-stats li { position: relative; padding: 0 30px; }
+.miyu_desc .mi-stats li:not(:last-child)::after { content: ""; position: absolute; right: -5px; top: calc(50% - 5px); width: 10px; height: 10px; border-radius: 50%; background: #fff; }
+.miyu_desc .mi-btnrow { display: flex; justify-content: center; }
+.miyu_desc a.mi-btn { display: inline-flex; align-items: center; justify-content: center; padding: 16px 30px; border-radius: 12px; background: #0c8ce9; color: #fff !important; font-size: 19px; font-weight: 700; text-decoration: none !important; box-shadow: 0 10px 40px #0c8ce966; transition: transform .2s, filter .2s; }
+.miyu_desc a.mi-btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
+.miyu_desc a.mi-btn.sm { padding: 10px 18px; font-size: 15px; border-radius: 10px; box-shadow: none; }
+.miyu_desc .mi-landing { position: relative; margin: 110px 0 32px; user-select: none; }
+.miyu_desc .mi-landing * { pointer-events: none; }
+.miyu_desc .mi-landing .mi-shot { position: relative; z-index: 5; transition: all .3s; -webkit-mask-image: linear-gradient(#000 72%, #0000 94%); mask-image: linear-gradient(#000 72%, #0000 94%); }
+.miyu_desc .mi-landing .mi-shot img { width: 100%; border-radius: 14px; border: 1px solid #ffffff24; display: block; }
+.miyu_desc .mi-landing .mi-grid { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); transition: all .3s; -webkit-mask-image: linear-gradient(#000 45%, #0000 70%); mask-image: linear-gradient(#000 45%, #0000 70%); }
+.miyu_desc .mi-landing .mi-grid img { width: 1400px; max-width: unset !important; }
+.miyu_desc .mi-landing .mi-stars { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); }
+.miyu_desc .mi-landing .mi-stars img { width: 1400px; max-width: unset !important; }
+.miyu_desc .mi-glow-s { position: absolute; top: -8%; left: -15%; width: 130%; height: 50%; filter: blur(14px); background: radial-gradient(26% 8% at 50% 20%, #4fb3ff 0%, #4fb3ff00 100%); transition: all .3s; }
+.miyu_desc .mi-glow-m { position: absolute; top: 0; left: 0; width: 128%; height: 46%; filter: blur(140px); transform: rotate(30deg); background: radial-gradient(49% 31% at 50% 48%, #0c8ce9 0%, #0c8ce900 100%); transition: all .3s; }
+.miyu_desc .mi-glow-l { position: absolute; top: 20%; left: 10%; width: 92%; height: 24%; opacity: .45; border-radius: 920px; filter: blur(200px); transform: rotate(8deg); background: #7b6cff; transition: all .3s; }
+.miyu_desc .mi-landing:hover .mi-shot { scale: 1.02; }
+.miyu_desc .mi-landing:hover .mi-glow-m { filter: blur(90px); height: 52%; transform: rotate(25deg); }
+.miyu_desc .mi-landing:hover .mi-glow-l { filter: blur(110px); transform: rotate(12deg); }
+.miyu_desc .mi-big { margin-top: 120px; font-size: 92px; font-weight: 900; line-height: 1; letter-spacing: -.035em; }
+.miyu_desc .mi-big.right { margin-top: 0; text-align: right; }
+.miyu_desc .mi-big .mi-grad { background: linear-gradient(90deg, #9fd8ff, #0c8ce9 55%, #8b7bff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.miyu_desc .mi-collage img { width: 100%; display: block; margin: 10px 0; pointer-events: none; }
+.miyu_desc .mi-note { margin: 28px 0; color: #c3c9d4; }
+.miyu_desc .mi-author-wrap { position: relative; margin: 200px 0; }
+.miyu_desc .mi-author { position: relative; z-index: 3; display: flex; align-items: center; gap: 36px; margin: 110px 0; padding: 16px; border-radius: 18px; border: 1px solid #0c8ce9; background: linear-gradient(90deg, #0c8ce9 0%, #0c8ce955 45%, #0000 100%); font-size: 30px; font-weight: 500; line-height: 1.3; }
+.miyu_desc .mi-author .mi-card { flex-shrink: 0; width: 260px; border-radius: 12px; overflow: hidden; background: #1e1f22; outline: 1px solid #ffffff33; }
+.miyu_desc .mi-author .mi-banner { height: 88px; background: linear-gradient(120deg, #8b7bff, #4fb3ff); }
+.miyu_desc .mi-author .mi-pfp { width: 92px; height: 92px; margin: -50px 0 0 16px; border-radius: 50%; border: 6px solid #1e1f22; overflow: hidden; }
+.miyu_desc .mi-author .mi-pfp img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.miyu_desc .mi-author .mi-who { padding: 8px 16px 16px; }
+.miyu_desc .mi-author .mi-who b { display: block; font-size: 20px; font-weight: 700; }
+.miyu_desc .mi-author .mi-who span { display: block; font-size: 14px; color: #b5bac1; }
+.miyu_desc .mi-author .mi-who i { display: inline-block; margin-top: 8px; padding: 3px 9px; border-radius: 6px; background: #0c8ce933; color: #9fd8ff; font-size: 12px; font-weight: 700; font-style: normal; }
+.miyu_desc .mi-author-bg { position: absolute; top: 50%; left: 50%; z-index: 1; width: 100%; height: 100%; filter: blur(100px); transform: translate(-50%, -50%) rotate(35deg); background: radial-gradient(49% 28% at 50% 48%, #0c8ce9 0%, #0c8ce900 100%); pointer-events: none; }
+.miyu_desc .mi-divider { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; color: #4fb3ff; font-size: 24px; font-weight: 500; }
+.miyu_desc .mi-divider span { height: 1px; }
+.miyu_desc .mi-divider span:first-child { background: linear-gradient(-90deg, #fff 0%, #fff0 100%); }
+.miyu_desc .mi-divider span:last-child { background: linear-gradient(90deg, #fff 0%, #fff0 100%); }
+.miyu_desc .mi-leader img { width: 100%; display: block; pointer-events: none; }
+.miyu_desc .mi-block { margin: 120px 0; }
+.miyu_desc .mi-checks { margin: 28px 0; }
+.miyu_desc .mi-check { display: flex; align-items: center; gap: 12px; margin: 10px 0; font-weight: 300; font-size: 17px; }
+.miyu_desc .mi-check img { width: 26px; height: 26px; flex-shrink: 0; }
+.miyu_desc .mi-check b { font-weight: 600; }
+.miyu_desc .mi-cmds { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.miyu_desc .mi-cmd { display: flex; align-items: center; gap: 8px; padding: 9px 17px; border-radius: 10px; border: 1px solid #ffffff1a; background: linear-gradient(30deg, #0c8ce93a, #2b2e354d); font-size: 20px; font-weight: 600; white-space: nowrap !important; }
+.miyu_desc .mi-cmd img { width: 22px; height: 22px; }
+.miyu_desc .mi-trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 30px; }
+.miyu_desc .mi-trio .mi-pic { height: 190px; display: flex; align-items: center; justify-content: center; padding: 12px; border-radius: 12px; background: radial-gradient(80% 80% at 50% 0%, #0c8ce926, transparent 70%), #10141c; border: 1px solid #ffffff14; }
+.miyu_desc .mi-trio .mi-pic img { max-height: 166px; width: auto; border-radius: 8px; display: block; }
+.miyu_desc .mi-trio .mi-tt { margin-top: 16px; color: #4fb3ff; font-size: 22px; font-weight: 700; }
+.miyu_desc .mi-trio p { margin: 6px 0 0; color: #c3c9d4; font-size: 15px; }
+.miyu_desc .mi-fgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+.miyu_desc .mi-fitem { position: relative; overflow: hidden; border-radius: 12px; outline: 1px solid #ffffff17; background: #07080ecc linear-gradient(-45deg, #ffffff03, #ffffff0d, #ffffff03); }
+.miyu_desc .mi-badge { position: absolute; top: 28px; right: 28px; z-index: 2; padding: 4px 11px; border-radius: 999px; background: #0c8ce9; font-size: 12px; font-weight: 700; box-shadow: 0 6px 18px #0c8ce966; }
+.miyu_desc .mi-fimg { margin: 16px; }
+.miyu_desc .mi-fimg img { width: 100%; display: block; border-radius: 10px; outline: 1px solid #ffffff22; }
+.miyu_desc .mi-fname { margin: 16px; color: #4fb3ff; font-size: 24px; font-weight: 700; }
+.miyu_desc .mi-fdesc { margin: -8px 16px 18px; }
+.miyu_desc .mi-fdesc ul { margin: 14px 0 18px; padding: 0 20px; list-style: disc; color: #d5d9e3; }
+.miyu_desc .mi-fdesc li { margin: 4px 0; }
+@media screen and (max-width: 1230px) {
+.miyu_desc .mi-stats { flex-direction: column; align-items: center; gap: 6px; }
+.miyu_desc .mi-stats li:not(:last-child)::after { content: none; }
+.miyu_desc .mi-big { font-size: 58px; }
+.miyu_desc .mi-author { flex-direction: column; padding: 32px; text-align: center; }
+.miyu_desc .mi-trio, .miyu_desc .mi-fgrid { grid-template-columns: 1fr; }
+}
+</style>
+<div class="mi-h mi-center">The all-in-one bot that feels <span class="mi-blue">easy</span></div>
+<ul class="mi-stats">
+<li>55+ modules</li>
+<li>100+ commands</li>
+<li>English &amp; Polish</li>
+</ul>
+<div class="mi-btnrow"><a class="mi-btn" href="https://top.gg/bot/1376962306726039572/invite">Add Miyū to my server</a></div>
+<div class="mi-landing">
+<div class="mi-shot"><img src="assets/dashboard.png" alt="The Miyū dashboard: server overview with member growth chart, demographics and quick links to modules." loading="lazy"></div>
+<div class="mi-grid"><img src="assets/grid.svg" alt="" aria-hidden="true"></div>
+<div class="mi-glow-s"></div>
+<div class="mi-glow-m"></div>
+<div class="mi-glow-l"></div>
+<div class="mi-stars"><img src="assets/stars.svg" alt="" aria-hidden="true"></div>
+</div>
+<div class="mi-h mi-center">one dashboard, every setting</div>
+<div class="mi-big">Flip a switch,</div>
+<div class="mi-collage"><img src="assets/modules.png" alt="Miyū modules with on and off switches: Welcome image, Leveling, Anti-nuke, Quote cards, Tickets, Auto moderation." loading="lazy"></div>
+<div class="mi-big right"><span class="mi-grad">it just works.</span></div>
+<div class="mi-note">No commands to memorise. Every module is set up in the web dashboard, and every message Miyū sends can be edited like a Discord embed.</div>
+<div class="mi-btnrow" style="margin-top: 180px;"><a class="mi-btn" href="https://top.gg/bot/1376962306726039572/invite">Try Miyū today</a></div>
+<div class="mi-author-wrap">
+<div class="mi-author">
+<div class="mi-card">
+<div class="mi-banner"></div>
+<div class="mi-pfp"><img src="assets/bot-avatar.png" alt="Miyū"></div>
+<div class="mi-who"><b>Miyū</b><span>miyubot.xyz</span><i>Indie made</i></div>
+</div>
+<div>Made by an indie developer,<br>shaped by the servers that use it.</div>
+</div>
+<div class="mi-author-bg"></div>
+</div>
+<div class="mi-divider"><span></span>The secret?<span></span></div>
+<div class="mi-h mi-center">Members who show up get rewarded</div>
+<div class="mi-leader"><img src="assets/leader.png" alt="Leaderboard: Mochi first with 16 540 XP, Pixel second, Boo third." loading="lazy"></div>
+<div class="mi-block">
+<div class="mi-h">Levels &amp; server economy</div>
+<div class="mi-hsub">Give people a reason to come back <span class="mi-blue">every day</span>.</div>
+<div class="mi-checks">
+<div class="mi-check"><img src="assets/tick.svg" alt=""><div>XP for messages and voice, with level-up cards</div></div>
+<div class="mi-check"><img src="assets/tick.svg" alt=""><div><b>Role rewards:</b> new roles at the levels you choose</div></div>
+<div class="mi-check"><img src="assets/tick.svg" alt=""><div><b>Economy:</b> coins, daily rewards, blackjack, slots and robbing friends</div></div>
+<div class="mi-check"><img src="assets/tick.svg" alt=""><div><b>Top.gg votes:</b> thank voters, give a role, remind them to vote again</div></div>
+<div class="mi-check mi-hsub" style="font-weight:600">Commands people love:</div>
+</div>
+<div class="mi-cmds">
+<div class="mi-cmd"><img src="assets/slash.svg" alt="/">rank</div>
+<div class="mi-cmd"><img src="assets/slash.svg" alt="/">leaderboard</div>
+<div class="mi-cmd"><img src="assets/slash.svg" alt="/">economy</div>
+<div class="mi-cmd"><img src="assets/slash.svg" alt="/">giveaway</div>
+<div class="mi-cmd"><img src="assets/slash.svg" alt="/">scrapbook</div>
+<div class="mi-cmd"><img src="assets/slash.svg" alt="/">ship</div>
+<div class="mi-cmd"><img src="assets/slash.svg" alt="/">rep</div>
+<div class="mi-cmd"><img src="assets/slash.svg" alt="/">poll</div>
+<div class="mi-cmd"><img src="assets/slash.svg" alt="/">music</div>
+</div>
+</div>
+<div class="mi-btnrow" style="margin-bottom: 120px;"><a class="mi-btn" href="https://top.gg/bot/1376962306726039572/invite">Add Miyū to my server</a></div>
+<div class="mi-block">
+<div class="mi-h">Moments worth keeping</div>
+<div class="mi-trio">
+<div><div class="mi-pic"><img src="assets/welcome-card.png" alt="Welcome card"></div><div class="mi-tt">Welcome cards</div><p>Your background, the member's avatar and the member count.</p></div>
+<div><div class="mi-pic"><img src="assets/quote-classic.png" alt="Quote card"></div><div class="mi-tt">Quote cards</div><p>Reply to any message with @Miyū and it becomes a card.</p></div>
+<div><div class="mi-pic"><img src="assets/f-giveaway.png" alt="Giveaway message"></div><div class="mi-tt">Giveaways</div><p>Requirements, bonus entries and winners picked for you.</p></div>
+</div>
+</div>
+<div class="mi-block">
+<div class="mi-h">Everything else you need</div>
+<div class="mi-fgrid">
+<div class="mi-fitem"><span class="mi-badge">Free</span>
+<div class="mi-fimg"><img src="assets/f-tickets.png" alt=""></div>
+<div class="mi-fname">Tickets &amp; modmail</div>
+<div class="mi-fdesc"><ul><li>Support panel with buttons and categories</li><li>Staff can claim and close tickets</li><li>Members can also open a ticket by DM</li></ul><a class="mi-btn sm" href="https://top.gg/bot/1376962306726039572/invite">Add to server</a></div>
+</div>
+<div class="mi-fitem"><span class="mi-badge">Free</span>
+<div class="mi-fimg"><img src="assets/f-mod.png" alt=""></div>
+<div class="mi-fname">Moderation &amp; safety</div>
+<div class="mi-fdesc"><ul><li>Auto moderation with warn punishments</li><li>Anti-nuke, anti-scam and a spam trap channel</li><li>Audit logs for every change</li></ul><a class="mi-btn sm" href="https://top.gg/bot/1376962306726039572/invite">Add to server</a></div>
+</div>
+<div class="mi-fitem"><span class="mi-badge">Free</span>
+<div class="mi-fimg"><img src="assets/f-embed.png" alt=""></div>
+<div class="mi-fname">Embeds &amp; messages</div>
+<div class="mi-fdesc"><ul><li>Live embed creator and Components V2 creator</li><li>Scheduled and sticky messages</li><li>Autoresponder for common questions</li></ul><a class="mi-btn sm" href="https://top.gg/bot/1376962306726039572/invite">Add to server</a></div>
+</div>
+<div class="mi-fitem"><span class="mi-badge">Free</span>
+<div class="mi-fimg"><img src="assets/f-notify.png" alt=""></div>
+<div class="mi-fname">Notifications</div>
+<div class="mi-fdesc"><ul><li>YouTube and Twitch alerts</li><li>Free game deals and bump reminders</li><li>Stat channels and auto voice channels</li></ul><a class="mi-btn sm" href="https://top.gg/bot/1376962306726039572/invite">Add to server</a></div>
+</div>
+</div>
+</div>
+<div class="mi-btnrow" style="margin: 80px 0 40px;"><a class="mi-btn" href="https://top.gg/bot/1376962306726039572/invite">Start with Miyū</a></div>
+</div>
+
+</main></body>
+</html>
